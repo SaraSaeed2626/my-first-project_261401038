@@ -5,5 +5,6 @@ my first GitHub respository
 This is my first GitHub repository created in ICT Lab. 
 ## Student Info 
 - Name: [Sara Saeed] 
+- Name: [Sara Khan] 
 - Program: BS CE -
  Date: DECEMBER, 2026
